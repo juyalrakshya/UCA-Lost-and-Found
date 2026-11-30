@@ -1,7 +1,7 @@
 
-// ============================================
-// UCA LOST & FOUND - MAIN JAVASCRIPT
-// ============================================
+
+/* UCA LOST & FOUND PLATFORM */
+
 
 // Sample demonstration reports
 const sampleItems = [
@@ -49,9 +49,9 @@ const sampleItems = [
     }
 ];
 
-// ============================================
+
 // STORAGE FUNCTIONS
-// ============================================
+
 
 function getItems() {
     try {
@@ -82,9 +82,9 @@ function getCurrentUser() {
     }
 }
 
-// ============================================
+
 // REUSABLE ELEMENT FUNCTIONS
-// ============================================
+
 
 function makeElement(tag, className, text) {
     const element = document.createElement(tag);
@@ -143,9 +143,9 @@ function createItemCard(item) {
     return card;
 }
 
-// ============================================
+
 // HOMEPAGE
-// ============================================
+
 
 function displayRecentItems() {
     const container = document.getElementById("recentItems");
@@ -198,9 +198,9 @@ if (homeSearch) {
     });
 }
 
-// ============================================
+
 // BROWSE ITEMS PAGE
-// ============================================
+
 
 let selectedStatus = "all";
 
@@ -280,9 +280,9 @@ document.querySelectorAll(".filter-tab").forEach(button => {
 });
 // Display all items immediately when Browse Items opens
 displayBrowseItems();
-// ============================================
+
 // REPORT AN ITEM
-// ============================================
+
 
 const reportForm = document.getElementById("reportForm");
 
@@ -356,9 +356,9 @@ if (reportForm) {
     });
 }
 
-// ============================================
+
 // MY REPORTS PAGE
-// ============================================
+
 
 function displayMyReports() {
     const container = document.getElementById("myReportsList");
@@ -409,9 +409,9 @@ function displayMyReports() {
 
 displayMyReports();
 
-// ============================================
+
 // DEMO LOGIN
-// ============================================
+
 
 const loginForm = document.getElementById("loginForm");
 
@@ -442,9 +442,9 @@ if (loginForm) {
     });
 }
 
-// ============================================
+
 // ADMIN DASHBOARD
-// ============================================
+
 
 function displayAdminReports() {
     const container = document.getElementById("adminReports");
@@ -545,9 +545,9 @@ function displayAdminReports() {
 
 displayAdminReports();
 
-// ============================================
+
 // ITEM DETAILS PAGE
-// ============================================
+
 
 function displayItemDetails() {
     const container = document.getElementById("itemDetails");
@@ -625,9 +625,9 @@ function displayItemDetails() {
 
 displayItemDetails();
 
-// ============================================
+
 // LOG OUT
-// ============================================
+
 
 const logoutButton = document.getElementById("logoutButton");
 
@@ -638,9 +638,9 @@ if (logoutButton) {
     });
 }
 
-// ============================================
+
 // MOBILE NAVIGATION
-// ============================================
+
 
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.querySelector(".navbar nav");
@@ -651,9 +651,8 @@ if (menuToggle && navLinks) {
     });
 }
 
-// ============================================
+
 // INITIALISE HOMEPAGE
-// ============================================
 
 displayRecentItems();
 updateStatistics();

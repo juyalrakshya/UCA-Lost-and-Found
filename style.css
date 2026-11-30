@@ -1,7 +1,5 @@
 
-/* ===========================
-   GLOBAL SETTINGS
-=========================== */
+/* GLOBAL SETTINGS */
 
 
 :root {
@@ -20,9 +18,7 @@
 
 
 
-/* ===========================
-   TOP BAR
-=========================== */
+/* TOP BAR */
 
 .top-bar {
     background: #2b2027;
@@ -38,9 +34,7 @@
 }
 
 
-/* ===========================
-   NAVIGATION
-=========================== */
+/* NAVIGATION */
 
 .header {
     background: white;
@@ -134,9 +128,7 @@
 }
 
 
-/* ===========================
-   HERO SECTION
-=========================== */
+/* HERO SECTION */
 
 .hero {
     background: linear-gradient(
@@ -319,9 +311,7 @@
 }
 
 
-/* ===========================
-   STATISTICS
-=========================== */
+/* STATISTICS */
 
 .statistics {
     margin-top: -20px;
@@ -354,9 +344,7 @@
 }
 
 
-/* ===========================
-   RECENT ITEMS
-=========================== */
+/* RECENT ITEMS */
 
 .recent-section,
 .how-section {
@@ -395,9 +383,7 @@
 }
 
 
-/* ===========================
-   HOW IT WORKS
-=========================== */
+/* HOW IT WORKS */
 
 .how-section {
     background: var(--cream);
@@ -434,9 +420,7 @@
 }
 
 
-/* ===========================
-   FOOTER
-=========================== */
+/* FOOTER */
 
 .footer {
     background: #2b2027;
@@ -479,9 +463,7 @@
 }
 
 
-/* ===========================
-   RESPONSIVE DESIGN
-=========================== */
+/* RESPONSIVE DESIGN */
 
 @media (max-width: 950px) {
 
@@ -586,9 +568,7 @@
 
 }
 
-/* =====================================
-   SHARED STYLES FOR ALL OTHER PAGES
-===================================== */
+/* SHARED STYLES FOR ALL OTHER PAGES */
 
 .active {
     color: var(--wine) !important;
@@ -1082,9 +1062,7 @@
     }
 }
 
-/* ==========================================
-   UCA BLACK & YELLOW DESIGN SYSTEM
-========================================== */
+/* UCA BLACK & YELLOW DESIGN */
 
 body {
     background: #FAFAF7;
@@ -1363,9 +1341,7 @@ textarea:focus-visible {
     }
 }
 
-/* =========================================
-   FINAL UCA FARNHAM LIME + BLACK THEME
-========================================= */
+/* BLACK THEME */
 
 :root {
     --wine: #C8F000;
@@ -1421,7 +1397,7 @@ body {
     color: #050505 !important;
 }
 
-/* Homepage hero: full width and centred */
+/* Homepage hero centred */
 
 .hero-centred {
     width: 100%;
@@ -1785,9 +1761,7 @@ body {
     }
 }
 
-/* =========================================
-   HOMEPAGE CENTRED SECTIONS
-========================================= */
+/* HOMEPAGE CENTRED SECTIONS */
 
 .home-section {
     width: 100%;
